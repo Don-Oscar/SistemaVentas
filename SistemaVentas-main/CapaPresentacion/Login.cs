@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Runtime.Remoting.Contexts;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -50,6 +51,23 @@ namespace CapaPresentacion
         private void textBox2_TextChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void btningresar_Click(object sender, EventArgs e)
+        {
+            menuusarioo form = new menuusarioo();
+
+            form.Show();    
+            this.Hide();
+
+            form.FormClosing += frm_closing;
+        }
+
+        private void frm_closing (object sender, FormClosingEventArgs e)
+        {
+            txtdocumento.Text = "";
+            txtclave.Text = "";
+            this.Show();
         }
     }
 }

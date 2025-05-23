@@ -4,9 +4,14 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
+using System.Data;
+using System.Data.SqlClient;
+using CapaEntidad;
+
 namespace CapaDatos
 {
-    public class Class1
+    public class CD_Usuario
     {
+        public List<Usuario>
     }
 }

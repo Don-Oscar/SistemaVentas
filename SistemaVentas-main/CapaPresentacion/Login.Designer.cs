@@ -31,10 +31,7 @@
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.iconPictureBox1 = new FontAwesome.Sharp.IconPictureBox();
-            this.txtclave = new System.Windows.Forms.TextBox();
-            this.txtdocumento = new System.Windows.Forms.TextBox();
             this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
             this.btningresar = new FontAwesome.Sharp.IconButton();
             this.btncancelar = new FontAwesome.Sharp.IconButton();
             ((System.ComponentModel.ISupportInitialize)(this.iconPictureBox1)).BeginInit();
@@ -48,7 +45,6 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(354, 412);
             this.label1.TabIndex = 0;
-            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // label2
             // 
@@ -75,42 +71,20 @@
             this.iconPictureBox1.TabIndex = 2;
             this.iconPictureBox1.TabStop = false;
             // 
-            // txtclave
             // 
-            this.txtclave.Location = new System.Drawing.Point(428, 178);
-            this.txtclave.Name = "txtclave";
-            this.txtclave.PasswordChar = '*';
-            this.txtclave.Size = new System.Drawing.Size(281, 22);
-            this.txtclave.TabIndex = 3;
-            this.txtclave.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
-            // txtdocumento
             // 
-            this.txtdocumento.Location = new System.Drawing.Point(428, 110);
-            this.txtdocumento.Name = "txtdocumento";
-            this.txtdocumento.Size = new System.Drawing.Size(281, 22);
-            this.txtdocumento.TabIndex = 4;
-            this.txtdocumento.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
             // 
             // label3
             // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(425, 91);
+            this.label3.AutoSize = false;
+            this.label3.Location = new System.Drawing.Point(428, 125);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(101, 16);
+            this.label3.Size = new System.Drawing.Size(281, 52);
             this.label3.TabIndex = 5;
-            this.label3.Text = "Nro Documento";
-            this.label3.Click += new System.EventHandler(this.label3_Click);
+            this.label3.Text = "Explora el menú y las pantallas previstas del sistema.";
             // 
-            // label4
             // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(425, 159);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(76, 16);
-            this.label4.TabIndex = 6;
-            this.label4.Text = "Contraseña";
-            this.label4.Click += new System.EventHandler(this.label4_Click);
             // 
             // btningresar
             // 
@@ -127,7 +101,7 @@
             this.btningresar.Name = "btningresar";
             this.btningresar.Size = new System.Drawing.Size(130, 28);
             this.btningresar.TabIndex = 7;
-            this.btningresar.Text = "Ingresar";
+            this.btningresar.Text = "Abrir demo";
             this.btningresar.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btningresar.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btningresar.UseVisualStyleBackColor = false;
@@ -148,7 +122,7 @@
             this.btncancelar.Name = "btncancelar";
             this.btncancelar.Size = new System.Drawing.Size(130, 28);
             this.btncancelar.TabIndex = 8;
-            this.btncancelar.Text = "Cancelar";
+            this.btncancelar.Text = "Salir";
             this.btncancelar.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btncancelar.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btncancelar.UseVisualStyleBackColor = false;
@@ -156,24 +130,21 @@
             // 
             // Login
             // 
+            this.AcceptButton = this.btningresar;
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(767, 412);
             this.Controls.Add(this.btncancelar);
             this.Controls.Add(this.btningresar);
-            this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
-            this.Controls.Add(this.txtdocumento);
-            this.Controls.Add(this.txtclave);
             this.Controls.Add(this.iconPictureBox1);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "Login";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Login";
-            this.Load += new System.EventHandler(this.Login_Load);
+            this.Text = "Sistema de Ventas | Demo";
             ((System.ComponentModel.ISupportInitialize)(this.iconPictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -185,10 +156,7 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private FontAwesome.Sharp.IconPictureBox iconPictureBox1;
-        private System.Windows.Forms.TextBox txtclave;
-        private System.Windows.Forms.TextBox txtdocumento;
         private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label4;
         private FontAwesome.Sharp.IconButton btningresar;
         private FontAwesome.Sharp.IconButton btncancelar;
     }

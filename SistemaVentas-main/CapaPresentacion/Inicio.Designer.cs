@@ -167,7 +167,7 @@
             this.menuacerdade.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.menuacerdade.Name = "menuacerdade";
             this.menuacerdade.Size = new System.Drawing.Size(152, 69);
-            this.menuacerdade.Text = "Acerda de";
+            this.menuacerdade.Text = "Acerca de";
             this.menuacerdade.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             // 
             // menuStrip2
@@ -220,7 +220,7 @@
             this.Margin = new System.Windows.Forms.Padding(5);
             this.Name = "menuusarioo";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Form1";
+            this.Text = "Sistema de Ventas | Demo";
             this.Load += new System.EventHandler(this.Inicio_Load);
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
